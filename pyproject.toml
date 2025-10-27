@@ -1,0 +1,19 @@
+[project]
+name = "guilearn"
+version = "0.1.0"
+description = "Learning pyside6"
+readme = "README.md"
+authors = [
+    { name = "sirYofat", email = "siryofat@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyside6>=6.10.0",
+]
+
+[project.scripts]
+guilearn = "guilearn:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
